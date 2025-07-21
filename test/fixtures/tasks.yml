@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  workspace: one
+  content: MyString
+  done: false
+  due_at: 2025-07-21 15:03:53
+
+two:
+  workspace: two
+  content: MyString
+  done: false
+  due_at: 2025-07-21 15:03:53
